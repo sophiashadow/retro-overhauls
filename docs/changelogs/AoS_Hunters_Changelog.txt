@@ -1,0 +1,245 @@
+Castlevania: Aria of Sorrow (USA) - Hunter's Edition
+============================================================
+Source SHA-1: abd71fe01ebb201bcc133074db1dd8c5253776c7
+
+1. ASSEMBLY PATCHES (DEVANJ LUCK & STAT FIX):
+   0x021580: 0023 -> 0423  (INT/Stat calc base fix)
+   0x0684d2: 0004001520380c1a -> 80100c1a80102d18  (Soul drop Luck scaling fix (4x stronger + numerator bonus))
+   0x0685a4: 0004001510380c1a -> 80100c1a40102d18  (Item drop Luck scaling fix (4x stronger + numerator bonus))
+
+2. MONSTER TABLE (@ 0x0E9644, 113 enemies):
+   - Soul rarity lowered on 102 enemies (e.g. 180 -> 18, ~10x better base rate!)
+   - Item drop rarity lowered on 113 enemies (e.g. 20 -> 10, ~2x better base rate!)
+   - Enemy EXP boosted +30% on 110 enemies (capped at 65,000)
+
+3. HAMMER'S SHOP / ITEM PRICES (96 items rebalanced):
+   - Soul Eater Ring: 300,000G -> 30,000G (90% off!)
+   - All other items >= 500G: 40% off (rounded to nearest 50G)
+   Consumable [ 1] High Potion              (id=0x0001):   1,000G ->     600G
+   Consumable [ 2] Super Potion             (id=0x0002):   5,000G ->   3,000G
+   Consumable [ 6] High Mind Up             (id=0x0006):     800G ->     500G
+   Consumable [ 7] Mana Prism               (id=0x0007):   3,000G ->   1,800G
+   Consumable [10] Potato Pancake           (id=0x000a):   1,000G ->     600G
+   Consumable [11] Beef Curry               (id=0x000b):   1,200G ->     700G
+   Consumable [12] Ramen                    (id=0x000c):     800G ->     500G
+   Consumable [19] Strawberry               (id=0x0013):     530G ->     300G
+   Consumable [20] Melon                    (id=0x0014):   1,500G ->     900G
+   Weapon     [ 1] Baselard                 (id=0x0021):     600G ->     350G
+   Weapon     [ 2] Combat Knife             (id=0x0022):   1,000G ->     600G
+   Weapon     [ 4] Bastard Sword            (id=0x0024):   1,280G ->     750G
+   Weapon     [ 5] Whip Sword               (id=0x0025):   1,500G ->     900G
+   Weapon     [ 6] Gladius                  (id=0x0026):   1,800G ->   1,100G
+   Weapon     [ 7] Gram                     (id=0x0027):   4,000G ->   2,400G
+   Weapon     [ 8] Milican's Sword          (id=0x0028):   6,800G ->   4,100G
+   Weapon     [ 9] Hrunting                 (id=0x0029):   6,000G ->   3,600G
+   Weapon     [10] Mystletain               (id=0x002a):   8,800G ->   5,300G
+   Weapon     [11] Rahab's Sword            (id=0x002b):   9,800G ->   5,900G
+   Weapon     [12] Durandal                 (id=0x002c):  12,000G ->   7,200G
+   Weapon     [13] Laevatain                (id=0x002d):  14,000G ->   8,400G
+   Weapon     [14] Burtgang                 (id=0x002e):  15,000G ->   9,000G
+   Weapon     [15] Kaladbolg                (id=0x002f):  20,000G ->  12,000G
+   Weapon     [16] Vjaya                    (id=0x0030):  44,000G ->  26,400G
+   Weapon     [17] Balmung                  (id=0x0031):  50,000G ->  30,000G
+   Weapon     [18] Broadsword               (id=0x0032):   1,400G ->     850G
+   Weapon     [19] Scimitar                 (id=0x0033):   1,900G ->   1,150G
+   Weapon     [20] Claymore                 (id=0x0034):   3,500G ->   2,100G
+   Weapon     [21] Great Sword              (id=0x0035):   4,800G ->   2,900G
+   Weapon     [22] Joyeuse                  (id=0x0036): 180,000G -> 108,000G
+   Weapon     [23] Dainslef                 (id=0x0037):  30,000G ->  18,000G
+   Weapon     [24] Ascalon                  (id=0x0038):  12,000G ->   7,200G
+   Weapon     [25] Claimh Solais            (id=0x0039): 100,000G ->  60,000G
+   Weapon     [26] Final Sword              (id=0x003a):  99,000G ->  59,400G
+   Weapon     [28] Katana                   (id=0x003c):   2,200G ->   1,300G
+   Weapon     [29] Osafune                  (id=0x003d):   3,800G ->   2,300G
+   Weapon     [30] Onikiri                  (id=0x003e):   4,200G ->   2,500G
+   Weapon     [31] Kunitsuna                (id=0x003f):   5,900G ->   3,550G
+   Weapon     [32] Yasutsuna                (id=0x0040):  18,000G ->  10,800G
+   Weapon     [33] Muramasa                 (id=0x0041):  54,000G ->  32,400G
+   Weapon     [34] Hammer                   (id=0x0042):   1,200G ->     700G
+   Weapon     [35] Warhammer                (id=0x0043):   2,000G ->   1,200G
+   Weapon     [37] Tallhammer               (id=0x0045):  40,000G ->  24,000G
+   Weapon     [38] Battle Axe               (id=0x0046):   2,400G ->   1,450G
+   Weapon     [40] Rapier                   (id=0x0048):   1,000G ->     600G
+   Weapon     [41] Estoc                    (id=0x0049):   2,000G ->   1,200G
+   Weapon     [42] Cutall                   (id=0x004a):   1,700G ->   1,000G
+   Weapon     [43] Spear                    (id=0x004b):   1,500G ->     900G
+   Weapon     [44] Trident                  (id=0x004c):   2,100G ->   1,250G
+   Weapon     [45] Lance                    (id=0x004d):   3,000G ->   1,800G
+   Weapon     [46] Partizan                 (id=0x004e):   3,800G ->   2,300G
+   Weapon     [47] Gabolg                   (id=0x004f):   6,800G ->   4,100G
+   Weapon     [48] Gungner                  (id=0x0050):  56,000G ->  33,600G
+   Weapon     [49] Ronginus' Spear          (id=0x0051):  20,000G ->  12,000G
+   Weapon     [51] Kaiser Knuckle           (id=0x0053):  30,000G ->  18,000G
+   Weapon     [52] Mach Punch               (id=0x0054):   4,000G ->   2,400G
+   Weapon     [53] Whip Knuckle             (id=0x0055):   4,800G ->   2,900G
+   Weapon     [54] Poison Fist              (id=0x0056):   5,400G ->   3,250G
+   Weapon     [55] Handgun                  (id=0x0057):  12,000G ->   7,200G
+   Weapon     [56] Silver Gun               (id=0x0058):  77,000G ->  46,200G
+   Armor/Acc  [ 2] Gym Clothes              (id=0x005d):     600G ->     350G
+   Armor/Acc  [ 3] War Fatigues             (id=0x005e):   1,600G ->     950G
+   Armor/Acc  [ 4] Ninja Suit               (id=0x005f):   2,980G ->   1,800G
+   Armor/Acc  [ 5] Soldier Uniform          (id=0x0060):   2,800G ->   1,700G
+   Armor/Acc  [ 6] Pitch Black Suit         (id=0x0061):   9,600G ->   5,750G
+   Armor/Acc  [ 7] Olrox's Suit             (id=0x0062):  12,800G ->   7,700G
+   Armor/Acc  [ 8] Dracula's Tunic          (id=0x0063):  38,000G ->  22,800G
+   Armor/Acc  [ 9] Leather Plate            (id=0x0064):     800G ->     500G
+   Armor/Acc  [10] Copper Plate             (id=0x0065):   1,880G ->   1,150G
+   Armor/Acc  [11] Iron Plate               (id=0x0066):   2,800G ->   1,700G
+   Armor/Acc  [12] Steel Plate              (id=0x0067):   4,200G ->   2,500G
+   Armor/Acc  [13] Silver Plate             (id=0x0068):   8,000G ->   4,800G
+   Armor/Acc  [14] Gold Plate               (id=0x0069):  14,000G ->   8,400G
+   Armor/Acc  [15] Eversing                 (id=0x006a):  44,000G ->  26,400G
+   Armor/Acc  [16] Samurai Armor            (id=0x006b):   3,000G ->   1,800G
+   Armor/Acc  [17] Silk Robe                (id=0x006c):   1,500G ->     900G
+   Armor/Acc  [18] Elfin Robe               (id=0x006d):   5,000G ->   3,000G
+   Armor/Acc  [19] Death's Robe             (id=0x006e):  42,000G ->  25,200G
+   Armor/Acc  [20] Demon's Mail             (id=0x006f):  66,000G ->  39,600G
+   Armor/Acc  [21] Armor of Fire            (id=0x0070):   6,800G ->   4,100G
+   Armor/Acc  [22] Armor of Water           (id=0x0071):   5,200G ->   3,100G
+   Armor/Acc  [23] Blocking Mail            (id=0x0072):   9,800G ->   5,900G
+   Armor/Acc  [24] Army Jacket              (id=0x0073):   2,800G ->   1,700G
+   Armor/Acc  [26] Crimson Cloak            (id=0x0075):     600G ->     350G
+   Armor/Acc  [27] Black Cloak              (id=0x0076):   2,980G ->   1,800G
+   Armor/Acc  [32] Ancient Belt             (id=0x007b):   1,500G ->     900G
+   Armor/Acc  [33] Black Belt               (id=0x007c):     900G ->     550G
+   Armor/Acc  [34] Skull Necklace           (id=0x007d):     666G ->     400G
+   Armor/Acc  [35] Flame Necklace           (id=0x007e):     500G ->     300G
+   Armor/Acc  [36] Satan's Ring             (id=0x007f):  10,000G ->   6,000G
+   Armor/Acc  [37] Tear Of Blood            (id=0x0080):  10,000G ->   6,000G
+   Armor/Acc  [39] Rare Ring                (id=0x0082):  10,000G ->   6,000G
+   Armor/Acc  [40] Soul Eater Ring          (id=0x0083): 300,000G ->  30,000G
+   Armor/Acc  [41] Rune Ring                (id=0x0084):   8,000G ->   4,800G
+   Armor/Acc  [42] Sherman Ring             (id=0x0085):  12,000G ->   7,200G
+   Armor/Acc  [43] Gold Ring                (id=0x0086):   5,000G ->   3,000G
+
+4. EQUIPMENT INT BOOST (12 items upgraded for Soul/Spell builds):
+   Weapon [10] Mystletain            : INT 0 -> 2
+   Weapon [11] Rahab's Sword         : INT 0 -> 2
+   Weapon [13] Laevatain             : INT 0 -> 2
+   Weapon [15] Kaladbolg             : INT 0 -> 4
+   Weapon [16] Vjaya                 : INT 0 -> 2
+   Weapon [17] Balmung               : INT 0 -> 5
+   Weapon [37] Tallhammer            : INT 0 -> 3
+   Armor  [17] Silk Robe             : INT 5 -> 10
+   Armor  [18] Elfin Robe            : INT 10 -> 20
+   Armor  [26] Crimson Cloak         : INT 1 -> 5
+   Armor  [27] Black Cloak           : INT 2 -> 10
+   Armor  [35] Flame Necklace        : INT 1 -> 5
+
+5. MODIFIED ENEMY TABLE (ALL CHANGED ENTRIES):
+   #  0 HP=  10 | XP    1->   2 | SoulRarity   7-> 5 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #  1 HP=  18 | XP    1->   2 | SoulRarity 180->18 | ItemRarity 20->10 | drop_c= 93 drop_r= 34
+   #  2 HP=  20 | XP    3->   4 | SoulRarity   8-> 6 | ItemRarity 10-> 7 | drop_c=  0 drop_r=  0
+   #  3 HP=  20 | XP    2->   3 | SoulRarity   7-> 5 | ItemRarity 30->12 | drop_c=  0 drop_r=  0
+   #  4 HP=  60 | XP   10->  13 | SoulRarity  30->12 | ItemRarity 20->10 | drop_c=101 drop_r=  0
+   #  5 HP=  42 | XP    5->   6 | SoulRarity  12-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #  6 HP=  38 | XP    8->  10 | SoulRarity 120->18 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #  7 HP=  25 | XP   10->  13 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  5
+   #  8 HP=  75 | XP    9->  12 | SoulRarity 180->18 | ItemRarity 20->10 | drop_c=  0 drop_r=  6
+   #  9 HP=  25 | XP    2->   3 | SoulRarity  30->12 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 10 HP=  20 | XP    6->   8 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 11 HP=  95 | XP   20->  26 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 12 HP=  46 | XP    9->  12 | SoulRarity  12-> 6 | ItemRarity 10-> 7 | drop_c= 24 drop_r= 35
+   # 13 HP=  48 | XP   12->  16 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c= 73 drop_r=  0
+   # 14 HP=  10 | XP    1->   2 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 15 HP=  50 | XP   20->  26 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 16 HP=  20 | XP    8->  10 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  6
+   # 17 HP=  34 | XP   15->  20 | SoulRarity  40->12 | ItemRarity 20->10 | drop_c= 94 drop_r= 17
+   # 18 HP=  72 | XP   24->  31 | SoulRarity  69->15 | ItemRarity 15->10 | drop_c= 67 drop_r=102
+   # 19 HP=  75 | XP   22->  29 | SoulRarity   8-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 20 HP=  20 | XP    3->   4 | SoulRarity  12-> 6 | ItemRarity 20->10 | drop_c= 76 drop_r=  0
+   # 21 HP= 200 | XP   60->  78 | SoulRarity  15-> 9 | ItemRarity 25->12 | drop_c= 71 drop_r=  4
+   # 22 HP=  80 | XP   28->  36 | SoulRarity  20-> 9 | ItemRarity 25->12 | drop_c=  6 drop_r= 14
+   # 23 HP= 100 | XP   32->  42 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c=  1 drop_r=  0
+   # 24 HP=  10 | XP   15->  20 | SoulRarity  25-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r= 93
+   # 25 HP= 112 | XP   30->  39 | SoulRarity   9-> 6 | ItemRarity 20->10 | drop_c= 34 drop_r= 25
+   # 26 HP=  60 | XP   42->  55 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=124
+   # 27 HP=  30 | XP   15->  20 | SoulRarity 150->18 | ItemRarity 15->10 | drop_c= 10 drop_r=  0
+   # 28 HP= 200 | XP   40->  52 | SoulRarity  50->12 | ItemRarity 20->10 | drop_c=  0 drop_r= 16
+   # 29 HP=  25 | XP   22->  29 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r= 18
+   # 30 HP= 120 | XP   38->  49 | SoulRarity  12-> 6 | ItemRarity 15->10 | drop_c=  0 drop_r= 12
+   # 31 HP= 110 | XP   40->  52 | SoulRarity  50->12 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 32 HP= 150 | XP   40->  52 | SoulRarity  30->12 | ItemRarity 15->10 | drop_c= 35 drop_r=116
+   # 33 HP= 240 | XP  110-> 143 | SoulRarity  40->12 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 34 HP= 250 | XP  200-> 260 | SoulRarity  12-> 6 | ItemRarity 22->10 | drop_c=  0 drop_r= 22
+   # 35 HP= 300 | XP   80-> 104 | SoulRarity   6-> 5 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 36 HP= 150 | XP   55->  72 | SoulRarity  50->12 | ItemRarity 20->10 | drop_c=122 drop_r= 20
+   # 37 HP= 220 | XP   60->  78 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=120 drop_r=  0
+   # 38 HP= 170 | XP   75->  98 | SoulRarity  40->12 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 39 HP= 220 | XP   60->  78 | SoulRarity  30->12 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 40 HP=  80 | XP   30->  39 | SoulRarity   6-> 5 | ItemRarity 20->10 | drop_c= 19 drop_r=  0
+   # 41 HP=  55 | XP   80-> 104 | SoulRarity  50->12 | ItemRarity 20->10 | drop_c= 79 drop_r=103
+   # 42 HP= 180 | XP   75->  98 | SoulRarity   7-> 5 | ItemRarity 20->10 | drop_c= 21 drop_r= 80
+   # 43 HP=  90 | XP   67->  87 | SoulRarity  50->12 | ItemRarity 20->10 | drop_c=126 drop_r=127
+   # 44 HP=  30 | XP   10->  13 | SoulRarity  18-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 45 HP=  70 | XP   44->  57 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 46 HP= 380 | XP  120-> 156 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  1
+   # 47 HP= 110 | XP  100-> 130 | SoulRarity   8-> 6 | ItemRarity 15->10 | drop_c=  0 drop_r=108
+   # 48 HP= 300 | XP  200-> 260 | SoulRarity  32->12 | ItemRarity 20->10 | drop_c=126 drop_r=  7
+   # 49 HP=  52 | XP   60->  78 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  6 drop_r=  0
+   # 50 HP= 290 | XP  100-> 130 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=125 drop_r= 16
+   # 51 HP= 320 | XP   95-> 124 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  4 drop_r= 16
+   # 52 HP= 240 | XP  150-> 195 | SoulRarity  25-> 9 | ItemRarity 15->10 | drop_c=103 drop_r=  0
+   # 53 HP= 200 | XP  180-> 234 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  2
+   # 54 HP= 440 | XP  250-> 325 | SoulRarity  32->12 | ItemRarity 20->10 | drop_c=  0 drop_r= 39
+   # 55 HP=  70 | XP   90-> 117 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 56 HP= 150 | XP  100-> 130 | SoulRarity  12-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 57 HP=  30 | XP   10->  13 | SoulRarity 120->18 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 58 HP= 200 | XP  200-> 260 | SoulRarity  60->15 | ItemRarity 20->10 | drop_c=104 drop_r=  0
+   # 59 HP= 170 | XP  130-> 169 | SoulRarity  56->12 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 60 HP= 650 | XP  300-> 390 | SoulRarity  30->12 | ItemRarity 15->10 | drop_c=103 drop_r= 54
+   # 61 HP=  10 | XP   10->  13 | SoulRarity  12-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 62 HP= 100 | XP   80-> 104 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r= 15
+   # 63 HP=   1 | XP   10->  13 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  5
+   # 64 HP= 666 | XP  444-> 577 | SoulRarity  15-> 9 | ItemRarity 15->10 | drop_c=  0 drop_r= 44
+   # 65 HP= 280 | XP  100-> 130 | SoulRarity  12-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 66 HP= 260 | XP  280-> 364 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c= 78 drop_r=  0
+   # 67 HP= 400 | XP  300-> 390 | SoulRarity  25-> 9 | ItemRarity 15->10 | drop_c= 77 drop_r= 11
+   # 68 HP= 200 | XP  200-> 260 | SoulRarity  12-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 69 HP=1200 | XP 1000->1300 | SoulRarity  15-> 9 | ItemRarity 15->10 | drop_c=  0 drop_r= 41
+   # 70 HP= 350 | XP  200-> 260 | SoulRarity  50->12 | ItemRarity 30->12 | drop_c= 43 drop_r= 23
+   # 71 HP= 100 | XP  120-> 156 | SoulRarity 100->15 | ItemRarity 20->10 | drop_c=  9 drop_r=  0
+   # 72 HP= 500 | XP  400-> 520 | SoulRarity  60->15 | ItemRarity 20->10 | drop_c=  0 drop_r=  7
+   # 73 HP= 180 | XP  220-> 286 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c= 10 drop_r= 63
+   # 74 HP=  80 | XP   80-> 104 | SoulRarity  30->12 | ItemRarity 25->12 | drop_c=118 drop_r=  0
+   # 75 HP= 380 | XP  260-> 338 | SoulRarity  20-> 9 | ItemRarity 25->12 | drop_c= 85 drop_r=  0
+   # 76 HP=  80 | XP  180-> 234 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 77 HP= 800 | XP  400-> 520 | SoulRarity  60->15 | ItemRarity 20->10 | drop_c=  0 drop_r= 21
+   # 78 HP= 380 | XP  280-> 364 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 79 HP= 200 | XP  100-> 130 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 80 HP=2000 | XP  400-> 520 | SoulRarity  20-> 9 | ItemRarity 15->10 | drop_c= 24 drop_r= 25
+   # 81 HP= 100 | XP 3000->3900 | SoulRarity   1-> 1 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 82 HP= 180 | XP  380-> 494 | SoulRarity  25-> 9 | ItemRarity 20->10 | drop_c= 74 drop_r=115
+   # 83 HP= 200 | XP   80-> 104 | SoulRarity   2-> 2 | ItemRarity 20->10 | drop_c=123 drop_r=124
+   # 84 HP= 400 | XP  320-> 416 | SoulRarity  20-> 9 | ItemRarity 25->12 | drop_c= 86 drop_r=  0
+   # 85 HP= 200 | XP  345-> 448 | SoulRarity  13-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r= 13
+   # 86 HP= 200 | XP  400-> 520 | SoulRarity  11-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 87 HP=  70 | XP  240-> 312 | SoulRarity 180->18 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 88 HP= 929 | XP 1000->1300 | SoulRarity  80->15 | ItemRarity 20->10 | drop_c= 71 drop_r=  5
+   # 89 HP= 400 | XP  320-> 416 | SoulRarity  15-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 90 HP=1200 | XP 1500->1950 | SoulRarity  25-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 91 HP= 250 | XP  300-> 390 | SoulRarity  10-> 6 | ItemRarity 15->10 | drop_c= 64 drop_r= 87
+   # 92 HP=2000 | XP 1200->1560 | SoulRarity  12-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r= 45
+   # 93 HP= 600 | XP 1000->1300 | SoulRarity  10-> 6 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 94 HP= 300 | XP  380-> 494 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 95 HP= 550 | XP  360-> 468 | SoulRarity   5-> 5 | ItemRarity 20->10 | drop_c=121 drop_r= 19
+   # 96 HP= 100 | XP  200-> 260 | SoulRarity  30->12 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   # 97 HP=1500 | XP 1500->1950 | SoulRarity  25-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  2
+   # 98 HP= 200 | XP  500-> 650 | SoulRarity 120->18 | ItemRarity 20->10 | drop_c=  0 drop_r= 82
+   # 99 HP= 500 | XP  550-> 715 | SoulRarity  80->15 | ItemRarity 20->10 | drop_c=  0 drop_r= 66
+   #100 HP= 700 | XP  600-> 780 | SoulRarity  30->12 | ItemRarity 20->10 | drop_c=  0 drop_r= 41
+   #101 HP=9999 | XP  500-> 650 | SoulRarity  20-> 9 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #102 HP=1800 | XP 3000->3900 | SoulRarity  30->12 | ItemRarity 35->12 | drop_c=  8 drop_r=112
+   #103 HP=1200 | XP 2000->2600 | SoulRarity  30->12 | ItemRarity 30->12 | drop_c=106 drop_r= 59
+   #104 HP= 500 | XP  400-> 520 | SoulRarity   3-> 3 | ItemRarity 20->10 | drop_c=  0 drop_r= 46
+   #105 HP=3000 | XP 3000->3900 | SoulRarity  20-> 9 | ItemRarity 30->12 | drop_c=  0 drop_r=  3
+   #106 HP= 700 | XP 3000->3900 | SoulRarity   0-> 0 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #107 HP=4444 | XP 4444->5777 | SoulRarity   0-> 0 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #108 HP=5000 | XP 12000->15600 | SoulRarity   0-> 0 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #109 HP=4000 | XP 16000->20800 | SoulRarity   0-> 0 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #110 HP=6000 | XP    0->   0 | SoulRarity   0-> 0 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #111 HP=5000 | XP    0->   0 | SoulRarity   0-> 0 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+   #112 HP=9999 | XP    0->   0 | SoulRarity   0-> 0 | ItemRarity 20->10 | drop_c=  0 drop_r=  0
+
+GBA Header Checksum (0xBD): 0x84 -> 0x84
+Output SHA-1: 05b8d3c0f94820e107fbb41ceebbe87c2d1da1d0

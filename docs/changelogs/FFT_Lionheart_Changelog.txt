@@ -1,0 +1,15 @@
+Final Fantasy Tactics: The War of the Lions - Lionheart Edition
+================================================================
+- Preserves Slowdown Fix Mark 2 in EBOOT.BIN (all spell-lag patches intact!)
+- Fixed 3 corrupted bytes inside EBOOT.BIN's JobLevels table:
+    * Job 7 requirement byte (0xCE -> clean vanilla)
+    * Dark Knight requirement (corrupted 0xFB88 = Geo 15/Dra 11 IMPOSSIBLE -> fixed!)
+    * Job Level 4 JP threshold (corrupted 601 -> clean curve)
+- Streamlined Job Unlock Requirements (WotL Tweak-inspired):
+    * Dark Knight: Knight 5, Black Mage 5, Geomancer 3, Dragoon 3, Samurai 3, Ninja 3
+    * Onion Knight: Squire 3, Chemist 3
+    * Mime: Squire 5, Chemist 5, core classes 2-3
+    * Arithmetician/Bard/Dancer: trimmed mid-game reqs
+- Job Level JP curve: (100,200,400,700,1100,1600,2200,3000) -> (100, 200, 350, 550, 800, 1100, 1500, 2000) (~33% faster!)
+- 218 normal ability JP costs reduced ~35% (rounded to 10s, min 30)
+- 20 generic human jobs (0x4A..0x5F) boosted +1 Move (capped at 5)

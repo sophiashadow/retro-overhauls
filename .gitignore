@@ -1,0 +1,49 @@
+# Game ROMs, disc images, and BIOS files (NEVER commit)
+*.gba
+*.gbc
+*.gb
+*.nds
+*.3ds
+*.iso
+*.bin
+*.cue
+*.chd
+*.cso
+*.pbp
+*.rvz
+*.wbfs
+*.img
+*.mdf
+*.mds
+
+# Memory cards & saves
+*.ps2
+*.psu
+*.max
+*.cbs
+*.srm
+*.sav
+*.mcr
+*.mcd
+*.state*
+
+# Third-party patches & archives
+*.zip
+*.7z
+*.rar
+*.tar*
+*.xdelta
+*.ips
+*.bps
+*.ppf
+*.ups
+
+# Local backups & Python artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+out/
+work/
+*.bak
+.DS_Store

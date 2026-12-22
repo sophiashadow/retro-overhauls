@@ -1,0 +1,12 @@
+gametitle=Yu-Gi-Oh! The Duelists of the Roses (Redux II) [SLUS-20515]
+comment=CRC B6590F1C - Verified Zoom Glitch Fix enabled (from PCSX2 pcsx2_patches, miseru99).
+comment=Optional 16:9 lines left commented out because X-scaling needs a render fix for card battles.
+
+[Zoom Glitch Fix]
+author=miseru99
+patch=1,EE,D1FE04F0,extended,00000000
+patch=1,EE,21FE04F0,extended,3727C5AC
+
+// Uncomment ONLY if you want stretched Y-FOV widescreen:
+//patch=1,EE,21FE052C,extended,3FA06D3A
+//patch=1,EE,21FE0524,extended,44160000

@@ -1,0 +1,23 @@
+Yu-Gi-Oh! The Duelists of the Roses (USA) - Redux II v1.0.2
+============================================================
+Serial: SLUS-20515 | Patched ELF CRC: B6590F1C (vanilla: 07AD79C9)
+Base Patch: batzpup/Redux-II-Patch v1.0.2 (Redux.II.Patch.xdelta)
+
+Key Features:
+- ALL cards obtainable (includes All Cards Mod)
+- Faster Deck Leader ranking up (+ all monsters gain hidden card find & bonus slots)
+- Fuse Rituals directly in the hand
+- Reincarnation available after EVERY duel (instead of every 5)
+- AI double-tapping bug removed
+- Post-game Deck Cost restriction removed
+- Custom Duel room scrolling with shoulder buttons
+- Intro cutscene skipped automatically
+- Updated Leader Ability trees, rebalanced starter decks, and all new duels
+- Verified v1.0.1 fix for Toon monsters (Baby Dragon, Thousand Dragon, Winged Guardian #1/#2, Woodland Sprite, Time Wizard)
+
+NetherSX2 Config (gamesettings/B6590F1C.ini):
+- Vulkan, 2x Native, 4:3, Adaptive deinterlace (7), HWDownloadMode=3, MTVU On, EnableCheats=true
+- cheats/B6590F1C.pnach: Zoom Glitch Fix enabled (miseru99); optional Y-FOV widescreen left commented out.
+
+Known upstream emulator issue (vanilla + modded):
+- Occasional audio glitch/high-pitched tone leading to crash in PS2 emulation; save often and reset if heard.

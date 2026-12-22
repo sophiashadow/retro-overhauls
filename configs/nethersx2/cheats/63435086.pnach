@@ -1,0 +1,8 @@
+gametitle=Fire Pro Wrestling Returns (USA) [SLUS-21702]
+comment=CRC 63435086 - Optional 16:9 Widescreen Hack (disabled by default to avoid stretching 2D sprites).
+comment=No official PCSX2 pcsx2_patches No-Interlacing / Bloom / 60fps patch exists for SLUS-21702; deinterlace_mode=7 (Adaptive) is enabled in gamesettings instead.
+
+// Uncomment the 3 lines below and enable Cheats in game settings ONLY if you want stretched 16:9 camera:
+//patch=1,EE,2010533c,extended,3c013f40
+//patch=1,EE,20105340,extended,44810000
+//patch=1,EE,20105348,extended,4600c602

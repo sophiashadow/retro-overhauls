@@ -1,0 +1,18 @@
+FIRE PRO WRESTLING RETURNS (SLUS-21702 / CRC 63435086) - ULTIMATE SETUP GUIDE
+==========================================================================
+Slot 1 (Mcd001.ps2): DJKM_Starter_Pack_2016.ps2 (#1 of 15 saves — 63/71 legends, 78.4% edit density, 20 promos)
+Slot 2 (Mcd002.ps2): DJKM_Puro_Elitist.ps2 (76.3% edit density, 21 promos — FMW/AJPW/NJPW/Joshi/Deathmatch)
+
+WHERE TO CHERRY-PICK LEGENDS MISSING FROM SLOT 1 (via Data > Load Wrestler from Memory Card 2):
+  Undertaker   -> DJKM_AJPW_1991-93.ps2, Mcd001_LordWorm_Pre2010.ps2
+  Taker        -> DJKM_AJPW_1991-93.ps2, Mcd001_LordWorm_Pre2010.ps2
+  Flair        -> DJKM_90s_2.ps2, Mcd001_LordWorm_Pre2010.ps2
+  Goldberg     -> Mcd001_LordWorm_Pre2010.ps2
+  Foley        -> Mcd001_LordWorm_Pre2010.ps2
+  RVD          -> LordWorm_Post2010.ps2, LordWorm_TagTeams.ps2, Mcd001_LordWorm_Pre2010.ps2
+  Van Dam      -> DJKM_90s.ps2, DJKM_90s_Part1.ps2, DJKM_Starter_Pack_2015.ps2, DJKM_Starter_Pack_2016.ps2
+  Triple H     -> (not found by ASCII/FW scan)
+  Helmsley     -> DJKM_90s.ps2, DJKM_90s_Part1.ps2
+  Kane         -> DJKM_90s.ps2, DJKM_90s_2.ps2, DJKM_90s_Part1.ps2, DJKM_ECW_1995.ps2, DJKM_Puro_Elitist.ps2
+  Lesnar       -> DJKM_90s.ps2, DJKM_90s_Part1.ps2, DJKM_Puro_Elitist.ps2, DJKM_Starter_Pack_2015.ps2, DJKM_Starter_Pack_2016.ps2
+  Angle        -> DJKM_90s.ps2, DJKM_90s_2.ps2, DJKM_90s_Part1.ps2, DJKM_Puro_Elitist.ps2, DJKM_Starter_Pack_2015.ps2

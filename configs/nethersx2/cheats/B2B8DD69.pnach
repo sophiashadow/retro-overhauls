@@ -1,0 +1,8 @@
+gametitle=King of Colosseum II (English All Unlocked) [SLPM-65602]
+comment=CRC B2B8DD69 - Verified 16:9 True Widescreen (Arapapa, from kactusken KoC2 English repo)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=Arapapa
+patch=1,EE,00293400,word,3c013fab
+patch=1,EE,00293554,word,3c0140ab

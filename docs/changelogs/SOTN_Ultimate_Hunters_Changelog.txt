@@ -1,0 +1,179 @@
+Castlevania: SOTN Ultimate v1.5 - Hunter's Edition
+============================================================
+Preserves 100% of SOTN Ultimate v1.5 (Saturn/PSP areas, Maria, Richter,
+custom pause menus, Classic/Ultimate balance modes, retranslated JP dub).
+
+- DRA.BIN EnemyDef[] (426 entries @ 0x8544):
+    * 127 rare drop rates boosted (59 ultra-rare <=4/256 raised to 24/256 = ~9.4% base!)
+    * 114 uncommon drop rates boosted (36-48/256 = ~14-19% base!)
+    * 174 enemies give +25% XP
+- LIB.BIN Master Librarian Shop (31 items rebalanced):
+  0x13AC cat=0 id=0x86 unlock=4: 1,000G -> 600G
+  0x13B4 cat=0 id=0x4B unlock=4: 2,400G -> 1,400G
+  0x13BC cat=0 id=0x4C unlock=6: 5,000G -> 3,000G
+  0x13C4 cat=0 id=0x4D unlock=7: 8,000G -> 4,800G
+  0x13CC cat=0 id=0x4E unlock=7: 15,000G -> 9,000G
+  0x13DC cat=0 id=0x46 unlock=8: 2,000G -> 1,200G
+  0x13E4 cat=0 id=0x59 unlock=0: 1,500G -> 900G
+  0x13EC cat=0 id=0x80 unlock=0: 2,000G -> 1,200G
+  0x13F4 cat=0 id=0x5D unlock=0: 4,000G -> 2,400G
+  0x13FC cat=0 id=0x6F unlock=5: 10,000G -> 6,000G
+  0x1404 cat=0 id=0x71 unlock=5: 10,000G -> 6,000G
+  0x140C cat=0 id=0x70 unlock=5: 10,000G -> 6,000G
+  0x1414 cat=0 id=0x6A unlock=5: 12,000G -> 7,200G
+  0x1424 cat=0 id=0x07 unlock=0: 3,980G -> 2,400G
+  0x1434 cat=1 id=0x21 unlock=0: 1,000G -> 600G
+  0x143C cat=1 id=0x25 unlock=0: 4,000G -> 2,400G
+  0x1444 cat=1 id=0x2E unlock=5: 12,000G -> 7,200G
+  0x144C cat=2 id=0x04 unlock=0: 1,500G -> 900G
+  0x1454 cat=2 id=0x05 unlock=0: 4,000G -> 2,400G
+  0x145C cat=2 id=0x09 unlock=0: 12,000G -> 7,200G
+  0x1464 cat=3 id=0x32 unlock=0: 2,000G -> 1,200G
+  0x146C cat=3 id=0x33 unlock=0: 3,000G -> 1,800G
+  0x1474 Joseph's Cloak (cat=3 id=0x37): 30,000G -> 12,000G
+  0x147C cat=4 id=0x52 unlock=0: 3,000G -> 1,800G
+  0x1484 cat=4 id=0x3E unlock=1: 4,000G -> 2,400G
+  0x148C cat=4 id=0x4F unlock=4: 8,000G -> 4,800G
+  0x1494 Duplicator (cat=4 id=0x54): 500,000G -> 50,000G (unlock 8 -> 5)
+  0x14AC cat=6 id=0x02 unlock=130: 1,500G -> 900G
+  0x14B4 cat=6 id=0x03 unlock=131: 5,000G -> 3,000G
+  0x14BC cat=6 id=0x04 unlock=132: 8,000G -> 4,800G
+  0x14C4 cat=6 id=0x05 unlock=133: 15,000G -> 9,000G
+
+- PS1 Mode 2 Form 1 sectors regenerated & verified: DRA=9, LIB=1
+
+MODIFIED ENEMY DROP TABLE SAMPLE (all entries):
+  Enemy #  6 (HP=   42, EXP 50->62): rare id=136 (2->24/256) | uncommon id= 15 (16->48/256)
+  Enemy #  9 (HP=   61, EXP 80->100): rare id=220 (8->32/256) | uncommon id=216 (16->48/256)
+  Enemy # 11 (HP=   18, EXP 15->19): rare id=262 (4->24/256) | uncommon id=209 (16->48/256)
+  Enemy # 13 (HP=   24, EXP 15->19): rare id=146 (16->40/256) | uncommon id=298 (32->32/256)
+  Enemy # 14 (HP=  190, EXP 50->62): rare id=172 (8->32/256) | uncommon id=203 (16->48/256)
+  Enemy # 15 (HP=  190, EXP 50->62): rare id=172 (8->32/256) | uncommon id=203 (16->48/256)
+  Enemy # 16 (HP=   80, EXP 50->62): rare id=168 (6->32/256) | uncommon id=201 (8->36/256)
+  Enemy # 20 (HP=  180, EXP 50->62): rare id=379 (8->32/256) | uncommon id=216 (16->48/256)
+  Enemy # 23 (HP=  400, EXP 100->125): rare id=264 (8->32/256) | uncommon id=235 (8->36/256)
+  Enemy # 27 (HP=   10, EXP 12->15): rare id=129 (8->32/256) | uncommon id=360 (12->36/256)
+  Enemy # 29 (HP=   10, EXP 12->15): rare id=129 (8->32/256) | uncommon id=360 (16->48/256)
+  Enemy # 31 (HP=  240, EXP 555->694): rare id=242 (8->32/256) | uncommon id=275 (20->48/256)
+  Enemy # 34 (HP=   84, EXP 100->125): rare id=217 (8->32/256) | uncommon id=151 (16->48/256)
+  Enemy # 37 (HP=   35, EXP 600->750): rare id=268 (1->24/256) | uncommon id=198 (16->48/256)
+  Enemy # 38 (HP=  280, EXP 120->150): rare id=186 (10->32/256) | uncommon id=190 (16->48/256)
+  Enemy # 40 (HP=   11, EXP 17->21): rare id=175 (8->32/256) | uncommon id=155 (16->48/256)
+  Enemy # 41 (HP=   18, EXP 40->50): rare id=301 (8->32/256) | uncommon id=288 (10->36/256)
+  Enemy # 45 (HP=  250, EXP 40->50): rare id=142 (4->24/256) | uncommon id=131 (16->48/256)
+  Enemy # 46 (HP=  140, EXP 30->38): rare id=  0 (0->0/256) | uncommon id=131 (4->36/256)
+  Enemy # 48 (HP=   17, EXP 50->62): rare id=176 (6->32/256) | uncommon id=197 (16->48/256)
+  Enemy # 49 (HP=   20, EXP 30->38): rare id=334 (16->40/256) | uncommon id=278 (24->48/256)
+  Enemy # 61 (HP=   33, EXP 50->62): rare id=364 (4->24/256) | uncommon id=276 (24->48/256)
+  Enemy # 64 (HP=    1, EXP 10->12): rare id=130 (6->32/256) | uncommon id=287 (24->48/256)
+  Enemy # 67 (HP=   15, EXP 30->38): rare id=286 (16->40/256) | uncommon id=327 (16->48/256)
+  Enemy # 68 (HP=   36, EXP 50->62): rare id=195 (8->32/256) | uncommon id=257 (16->48/256)
+  Enemy # 71 (HP=  380, EXP 150->188): rare id=307 (3->24/256) | uncommon id=308 (4->36/256)
+  Enemy # 75 (HP=    9, EXP 10->12): rare id=131 (16->40/256) | uncommon id=280 (24->48/256)
+  Enemy # 77 (HP=  450, EXP 140->175): rare id=237 (32->40/256) | uncommon id=261 (16->48/256)
+  Enemy # 79 (HP=  320, EXP 666->832): rare id=245 (4->24/256) | uncommon id=143 (6->36/256)
+  Enemy # 83 (HP=   10, EXP 30->38): rare id=207 (8->32/256) | uncommon id=159 (24->48/256)
+  Enemy # 85 (HP=   60, EXP 60->75): rare id=198 (8->32/256) | uncommon id=133 (16->48/256)
+  Enemy # 88 (HP=   18, EXP 70->88): rare id=290 (2->24/256) | uncommon id=273 (32->32/256)
+  Enemy # 89 (HP=    1, EXP 4->5): rare id=141 (1->24/256) | uncommon id=284 (16->48/256)
+  Enemy # 93 (HP=   20, EXP 70->88): rare id=301 (12->32/256) | uncommon id=210 (16->48/256)
+  Enemy # 97 (HP=   90, EXP 90->112): rare id=199 (8->32/256) | uncommon id=263 (16->48/256)
+  Enemy # 99 (HP=   16, EXP 40->50): rare id=171 (6->32/256) | uncommon id=309 (12->36/256)
+  Enemy #102 (HP=   24, EXP 20->25): rare id=380 (1->24/256) | uncommon id=153 (8->36/256)
+  Enemy #104 (HP=    2, EXP 111->139): rare id=271 (2->24/256) | uncommon id=374 (8->36/256)
+  Enemy #105 (HP=   18, EXP 15->19): rare id=154 (16->40/256) | uncommon id=147 (32->32/256)
+  Enemy #106 (HP=   10, EXP 20->25): rare id=174 (8->32/256) | uncommon id=265 (8->36/256)
+  Enemy #107 (HP=    2, EXP 20->25): rare id=174 (8->32/256) | uncommon id=213 (24->48/256)
+  Enemy #108 (HP=   10, EXP 50->62): rare id=153 (16->40/256) | uncommon id=  7 (32->32/256)
+  Enemy #110 (HP=    1, EXP 5->6): rare id=298 (24->32/256) | uncommon id=  5 (16->48/256)
+  Enemy #111 (HP=  123, EXP 60->75): rare id=187 (6->32/256) | uncommon id=189 (8->36/256)
+  Enemy #113 (HP=    5, EXP 88->110): rare id=186 (6->32/256) | uncommon id=228 (16->48/256)
+  Enemy #114 (HP=   15, EXP 50->62): rare id=191 (6->32/256) | uncommon id=360 (24->48/256)
+  Enemy #115 (HP=   15, EXP 50->62): rare id=192 (6->32/256) | uncommon id=361 (24->48/256)
+  Enemy #116 (HP=   20, EXP 150->188): rare id=206 (4->24/256) | uncommon id=203 (8->36/256)
+  Enemy #118 (HP=   30, EXP 40->50): rare id=176 (6->32/256) | uncommon id=210 (8->36/256)
+  Enemy #120 (HP=   10, EXP 300->375): rare id=142 (16->40/256) | uncommon id=131 (32->32/256)
+  Enemy #121 (HP=    2, EXP 0->0): rare id=362 (16->40/256) | uncommon id=263 (16->48/256)
+  Enemy #122 (HP=   65, EXP 80->100): rare id=204 (4->24/256) | uncommon id=156 (8->36/256)
+  Enemy #124 (HP=   16, EXP 20->25): rare id=212 (16->40/256) | uncommon id=  7 (32->32/256)
+  Enemy #125 (HP=32767, EXP 0->0): rare id=219 (4->24/256) | uncommon id=212 (8->36/256)
+  Enemy #126 (HP=   20, EXP 444->555): rare id=244 (6->32/256) | uncommon id=131 (48->48/256)
+  Enemy #128 (HP=   15, EXP 30->38): rare id=210 (4->24/256) | uncommon id=135 (10->36/256)
+  Enemy #129 (HP=   90, EXP 80->100): rare id=224 (4->24/256) | uncommon id=219 (16->48/256)
+  Enemy #130 (HP=   30, EXP 10->12): rare id=  0 (0->0/256) | uncommon id=208 (8->36/256)
+  Enemy #131 (HP=   99, EXP 50->62): rare id=239 (8->32/256) | uncommon id=196 (12->36/256)
+  Enemy #133 (HP=  161, EXP 100->125): rare id=226 (8->32/256) | uncommon id=223 (16->48/256)
+  Enemy #136 (HP=  100, EXP 100->125): rare id=224 (4->24/256) | uncommon id=219 (16->48/256)
+  Enemy #137 (HP=   20, EXP 10->12): rare id=  0 (0->0/256) | uncommon id=155 (16->48/256)
+  Enemy #138 (HP=  540, EXP 400->500): rare id=252 (2->24/256) | uncommon id=249 (16->48/256)
+  Enemy #141 (HP=  200, EXP 150->188): rare id=367 (4->24/256) | uncommon id=152 (16->48/256)
+  Enemy #146 (HP=   32, EXP 50->62): rare id=151 (8->32/256) | uncommon id=299 (32->32/256)
+  Enemy #148 (HP=  200, EXP 160->200): rare id=152 (4->24/256) | uncommon id=362 (20->48/256)
+  Enemy #153 (HP=   88, EXP 333->416): rare id=384 (16->40/256) | uncommon id=199 (32->32/256)
+  Enemy #156 (HP=   11, EXP 10->12): rare id=272 (8->32/256) | uncommon id=  7 (16->48/256)
+  Enemy #157 (HP=   12, EXP 20->25): rare id=161 (8->32/256) | uncommon id=160 (16->48/256)
+  Enemy #158 (HP=   18, EXP 100->125): rare id=287 (4->24/256) | uncommon id=272 (8->36/256)
+  Enemy #159 (HP=   20, EXP 100->125): rare id=287 (8->32/256) | uncommon id=272 (16->48/256)
+  Enemy #161 (HP=  100, EXP 150->188): rare id=270 (8->32/256) | uncommon id=341 (32->32/256)
+  Enemy #162 (HP=  500, EXP 150->188): rare id=270 (2->24/256) | uncommon id=341 (8->36/256)
+  Enemy #163 (HP=32767, EXP 0->0): rare id=  0 (0->0/256) | uncommon id=161 (16->48/256)
+  Enemy #164 (HP=    1, EXP 0->0): rare id=  0 (0->0/256) | uncommon id=157 (16->48/256)
+  Enemy #165 (HP=   46, EXP 140->175): rare id=266 (8->32/256) | uncommon id=207 (16->48/256)
+  Enemy #167 (HP=  160, EXP 250->312): rare id=305 (8->32/256) | uncommon id=225 (16->48/256)
+  Enemy #177 (HP=    1, EXP 8->10): rare id=162 (12->32/256) | uncommon id=163 (48->48/256)
+  Enemy #178 (HP=   12, EXP 10->12): rare id=134 (4->24/256) | uncommon id=133 (24->48/256)
+  Enemy #180 (HP=   48, EXP 30->38): rare id=221 (4->24/256) | uncommon id=216 (16->48/256)
+  Enemy #182 (HP=    4, EXP 128->160): rare id=373 (16->40/256) | uncommon id=277 (48->48/256)
+  Enemy #183 (HP=   64, EXP 30->38): rare id=325 (12->32/256) | uncommon id=272 (13->36/256)
+  Enemy #185 (HP=  500, EXP 100->125): rare id=322 (1->24/256) | uncommon id=263 (255->128/256)
+  Enemy #186 (HP=  250, EXP 110->138): rare id=304 (4->24/256) | uncommon id=275 (32->32/256)
+  Enemy #188 (HP=  420, EXP 120->150): rare id=304 (4->24/256) | uncommon id=148 (8->36/256)
+  Enemy #190 (HP=  380, EXP 100->125): rare id=304 (4->24/256) | uncommon id=222 (16->48/256)
+  Enemy #193 (HP=   20, EXP 20->25): rare id=178 (8->32/256) | uncommon id=185 (8->36/256)
+  Enemy #195 (HP=   50, EXP 200->250): rare id=317 (2->24/256) | uncommon id=153 (32->32/256)
+  Enemy #211 (HP=  100, EXP 50->62): rare id=371 (8->32/256) | uncommon id=376 (16->48/256)
+  Enemy #216 (HP=   30, EXP 160->200): rare id=333 (16->40/256) | uncommon id=205 (24->48/256)
+  Enemy #217 (HP=  118, EXP 600->750): rare id=337 (6->32/256) | uncommon id=375 (16->48/256)
+  Enemy #221 (HP=  180, EXP 80->100): rare id=167 (5->32/256) | uncommon id=335 (8->36/256)
+  Enemy #224 (HP=  330, EXP 700->875): rare id=250 (4->24/256) | uncommon id=383 (12->36/256)
+  Enemy #225 (HP=  100, EXP 60->75): rare id=307 (2->24/256) | uncommon id=281 (32->32/256)
+  Enemy #227 (HP=   88, EXP 70->88): rare id=166 (6->32/256) | uncommon id=150 (12->36/256)
+  Enemy #228 (HP=  120, EXP 100->125): rare id=269 (2->24/256) | uncommon id=243 (4->36/256)
+  Enemy #229 (HP=  210, EXP 450->562): rare id=290 (6->32/256) | uncommon id=344 (8->36/256)
+  Enemy #233 (HP=  200, EXP 100->125): rare id=202 (3->24/256) | uncommon id=201 (5->36/256)
+  Enemy #236 (HP=  450, EXP 666->832): rare id=313 (4->24/256) | uncommon id=138 (8->36/256)
+  Enemy #239 (HP=   26, EXP 70->88): rare id=274 (2->24/256) | uncommon id=158 (16->48/256)
+  Enemy #246 (HP=   32, EXP 10->12): rare id=300 (4->24/256) | uncommon id= 15 (16->48/256)
+  Enemy #247 (HP=   26, EXP 30->38): rare id=201 (2->24/256) | uncommon id=  9 (8->36/256)
+  Enemy #251 (HP=   22, EXP 35->44): rare id=217 (4->24/256) | uncommon id= 10 (4->36/256)
+  Enemy #261 (HP=   80, EXP 50->62): rare id=142 (2->24/256) | uncommon id=215 (16->48/256)
+  Enemy #262 (HP=  150, EXP 1000->1250): rare id=248 (6->32/256) | uncommon id=376 (16->48/256)
+  Enemy #264 (HP=   48, EXP 1000->1250): rare id=318 (4->24/256) | uncommon id=179 (16->48/256)
+  Enemy #271 (HP=   65, EXP 80->100): rare id=247 (1->24/256) | uncommon id=229 (16->48/256)
+  Enemy #277 (HP=   70, EXP 50->62): rare id=241 (8->32/256) | uncommon id=283 (32->32/256)
+  Enemy #280 (HP=  500, EXP 1000->1250): rare id=378 (2->24/256) | uncommon id=286 (24->48/256)
+  Enemy #284 (HP=   43, EXP 66->82): rare id=382 (4->24/256) | uncommon id=277 (32->32/256)
+  Enemy #303 (HP=   12, EXP 20->25): rare id=141 (1->24/256) | uncommon id=284 (10->36/256)
+  Enemy #304 (HP=   12, EXP 30->38): rare id=141 (1->24/256) | uncommon id=284 (10->36/256)
+  Enemy #305 (HP=  300, EXP 140->175): rare id=291 (1->24/256) | uncommon id=270 (4->36/256)
+  Enemy #322 (HP=  120, EXP 1000->1250): rare id=269 (1->24/256) | uncommon id=210 (24->48/256)
+  Enemy #323 (HP=   50, EXP 1000->1250): rare id=292 (1->24/256) | uncommon id=188 (8->36/256)
+  Enemy #350 (HP=  120, EXP 100->125): rare id=190 (2->24/256) | uncommon id=361 (32->32/256)
+  Enemy #386 (HP=  320, EXP 250->312): rare id=319 (4->24/256) | uncommon id=196 (16->48/256)
+  Enemy #389 (HP=  280, EXP 200->250): rare id=293 (1->24/256) | uncommon id=230 (8->36/256)
+  Enemy #392 (HP=  100, EXP 1000->1250): rare id=270 (4->24/256) | uncommon id=231 (16->48/256)
+  Enemy #393 (HP=  550, EXP 1000->1250): rare id=270 (4->24/256) | uncommon id=231 (16->48/256)
+  Enemy #394 (HP=32767, EXP 0->0): rare id=  0 (0->0/256) | uncommon id=161 (16->48/256)
+  Enemy #395 (HP=    1, EXP 0->0): rare id=  0 (0->0/256) | uncommon id=157 (16->48/256)
+  Enemy #396 (HP=  500, EXP 1500->1875): rare id=321 (2->24/256) | uncommon id=255 (1->36/256)
+  Enemy #400 (HP=   50, EXP 50->62): rare id=360 (24->32/256) | uncommon id=  5 (16->48/256)
+  Enemy #402 (HP=  330, EXP 700->875): rare id=245 (3->24/256) | uncommon id=307 (5->36/256)
+  Enemy #405 (HP=  130, EXP 120->150): rare id=163 (12->32/256) | uncommon id=157 (24->48/256)
+  Enemy #406 (HP=  250, EXP 125->156): rare id=272 (3->24/256) | uncommon id=158 (16->48/256)
+  Enemy #414 (HP=  128, EXP 100->125): rare id=394 (8->32/256) | uncommon id=159 (24->48/256)
+  Enemy #415 (HP=   80, EXP 150->188): rare id=284 (10->32/256) | uncommon id=  7 (32->32/256)
+  Enemy #416 (HP=  110, EXP 250->312): rare id=396 (3->24/256) | uncommon id=275 (20->48/256)
+  Enemy #417 (HP=   20, EXP 120->150): rare id=290 (6->32/256) | uncommon id=272 (13->36/256)
+  Enemy #418 (HP=    4, EXP 90->112): rare id=290 (6->32/256) | uncommon id=287 (48->48/256)
+  Enemy #423 (HP=  280, EXP 210->262): rare id=142 (2->24/256) | uncommon id=138 (8->36/256)
+  Enemy #424 (HP=  300, EXP 220->275): rare id=269 (1->24/256) | uncommon id=201 (8->36/256)

@@ -1,0 +1,16 @@
+King of Colosseum II (English v0.2 - All Unlocked)
+============================================================
+Serial: SLPM-65602 | Patched ELF CRC: B2B8DD69
+Source ISO CRC32: fad699da -> Patched ISO CRC32: ec67acac (exact match!)
+Base Patch: kactusken/King-of-Colosseum-II-English v0.2 (All Unlocked)
+
+Key Features:
+- Full English translation: menus, match setup, configs, results, help lines, ~292 redrawn menu graphics
+- All wrestler names, nicknames, profiles, stats, and ~3,000 move names + CPU logic lists translated
+- Full Pro Wrestling Dojo (84 lessons), Match Maker mode, Survival Road & Secret Shop translated
+- Native proportional single-byte English text MIPS hook
+- ALL UNLOCKED from start: hidden wrestlers, cut Pancrase edit parts, rings, and options
+
+NetherSX2 Config (gamesettings/B2B8DD69.ini):
+- Vulkan, 2x Native, 16:9, Adaptive deinterlace (7), HWDownloadMode=3, MTVU On, EnableCheats=true
+- cheats/B2B8DD69.pnach: Verified 16:9 True Widescreen (Arapapa, matched directly to CRC B2B8DD69).

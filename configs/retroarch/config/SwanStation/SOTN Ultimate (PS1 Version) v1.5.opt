@@ -1,0 +1,7 @@
+duckstation_GPU.Renderer = "Vulkan"
+duckstation_GPU.ResolutionScale = "1"
+duckstation_GPU.TrueColor = "true"
+duckstation_GPU.ScaledDithering = "true"
+duckstation_GPU.WidescreenHack = "false"
+duckstation_GPU.PGXPEnable = "false"
+duckstation_GPU.TextureFilter = "Nearest"

@@ -1,0 +1,61 @@
+Vagrant Story (USA, SLUS-01040) - Blood & Steel Edition
+============================================================
+1. BATTLE/BATTLE.PRG (2 sector(s) patched):
+   - Free Teleport: Teleport spell now costs 0 MP (subu $v0, $a0, $zero @ 44764)
+   - Friendly Mana Breaker: target-team check fix (@ 89848 & 89860, Zenith QoL)
+2. SLUS_010.40 (1 sector(s) patched):
+   - Perfect Analyze: Analyze spell byte 0xD1 -> 0x41 (@ 249273, Zenith QoL)
+3. Bonus Boss Chest Grimoire Rewards (Zenith QoL):
+   - MAP/MAP032.MPD: 2 chest byte(s) updated (1 sector(s))
+   - MAP/MAP286.MPD: 4 chest byte(s) updated (1 sector(s))
+   - MAP/MAP277.MPD: 3 chest byte(s) updated (1 sector(s))
+   - MAP/MAP298.MPD: 3 chest byte(s) updated (1 sector(s))
+   - MAP/MAP312.MPD: 3 chest byte(s) updated (1 sector(s))
+4. Boosted Enemy Item/Grimoire Drop Rates (343 records across 173 MPD rooms, 175 sectors):
+   - 1..16/255   ->  48/255 (~18.8%)
+   - 17..32/255  ->  64/255 (~25.1%)
+   - 33..63/255  ->  96/255 (~37.6%)
+   - 64..127/255 -> 128/255 (~50.2%)
+   Sample:
+   MAP/MAP009.MPD: item 0x144 drop  16/255 ->  48/255
+   MAP/MAP010.MPD: item 0x144 drop  32/255 ->  64/255
+   MAP/MAP010.MPD: item 0x143 drop  50/255 ->  96/255
+   MAP/MAP011.MPD: item 0x144 drop  25/255 ->  64/255
+   MAP/MAP012.MPD: item 0x144 drop  12/255 ->  48/255
+   MAP/MAP013.MPD: item 0x144 drop  32/255 ->  64/255
+   MAP/MAP015.MPD: item 0x144 drop  32/255 ->  64/255
+   MAP/MAP015.MPD: item 0x144 drop  38/255 ->  96/255
+   MAP/MAP016.MPD: item 0x147 drop  25/255 ->  64/255
+   MAP/MAP016.MPD: item 0x143 drop  25/255 ->  64/255
+   MAP/MAP016.MPD: item 0x143 drop  25/255 ->  64/255
+   MAP/MAP019.MPD: item 0x143 drop  38/255 ->  96/255
+   MAP/MAP019.MPD: item 0x14b drop  39/255 ->  96/255
+   MAP/MAP022.MPD: item 0x143 drop  25/255 ->  64/255
+   MAP/MAP022.MPD: item 0x144 drop  38/255 ->  96/255
+   MAP/MAP022.MPD: item 0x143 drop  25/255 ->  64/255
+   MAP/MAP024.MPD: item 0x144 drop  38/255 ->  96/255
+   MAP/MAP028.MPD: item 0x15a drop  13/255 ->  48/255
+   MAP/MAP030.MPD: item 0x154 drop  25/255 ->  64/255
+   MAP/MAP031.MPD: item 0x143 drop  38/255 ->  96/255
+   MAP/MAP034.MPD: item 0x144 drop  52/255 ->  96/255
+   MAP/MAP034.MPD: item 0x143 drop  25/255 ->  64/255
+   MAP/MAP036.MPD: item 0x145 drop  12/255 ->  48/255
+   MAP/MAP039.MPD: item 0x144 drop  48/255 ->  96/255
+   MAP/MAP039.MPD: item 0x14b drop  25/255 ->  64/255
+   MAP/MAP040.MPD: item 0x147 drop   8/255 ->  48/255
+   MAP/MAP040.MPD: item 0x144 drop  32/255 ->  64/255
+   MAP/MAP040.MPD: item 0x185 drop   8/255 ->  48/255
+   MAP/MAP040.MPD: item 0x144 drop  32/255 ->  64/255
+   MAP/MAP041.MPD: item 0x147 drop   8/255 ->  48/255
+   MAP/MAP041.MPD: item 0x144 drop  12/255 ->  48/255
+   MAP/MAP041.MPD: item 0x143 drop  52/255 ->  96/255
+   MAP/MAP042.MPD: item 0x14c drop  25/255 ->  64/255
+   MAP/MAP042.MPD: item 0x145 drop   8/255 ->  48/255
+   MAP/MAP042.MPD: item 0x143 drop  25/255 ->  64/255
+   MAP/MAP043.MPD: item 0x14b drop   8/255 ->  48/255
+   MAP/MAP043.MPD: item 0x143 drop  25/255 ->  64/255
+   MAP/MAP043.MPD: item 0x144 drop  12/255 ->  48/255
+   MAP/MAP044.MPD: item 0x144 drop   8/255 ->  48/255
+   MAP/MAP044.MPD: item 0x151 drop  12/255 ->  48/255
+
+Total PS1 Mode 2 Form 1 sectors regenerated & EDC/ECC verified: 183
