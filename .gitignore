@@ -47,3 +47,15 @@ out/
 work/
 *.bak
 .DS_Store
+
+# Local AI tool caches & secret hygiene
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.keystore
+*.jks
+.claude/settings.local.json
+.opencode/
+*.ai-scratch*
